@@ -1,0 +1,5 @@
+entry_id,value_date,amount,direction,narration,utr_cheque,counterparty
+B001,2026-12-01,5000.00,CREDIT,Payment INV001,UTR001,ABC Company
+B002,2026-12-02,2500.00,DEBIT,Payment INV002,UTR002,XYZ Traders
+B003,2026-12-03,3500.00,CREDIT,Payment INV003,UTR003,ABC Company
+B004,2026-12-04,1500.00,DEBIT,Payment INV004,UTR004,LMN Stores
