@@ -1,0 +1,16 @@
+{
+  "as_of_date": "2026-12-08",
+  "ledger_opening_balance": "0",
+  "bank_opening_balance": "0",
+  "balance_per_books": "4500.00",
+  "cheques_issued_not_presented": "0.00",
+  "cheques_deposited_not_credited": "0.00",
+  "bank_credits_not_in_books": "0.00",
+  "bank_debits_not_in_books": "0.00",
+  "computed_balance_per_bank": "4500.00",
+  "actual_balance_per_bank": "4500.00",
+  "difference": "0.00",
+  "status": "BALANCED",
+  "is_balanced": true,
+  "notes": []
+}

@@ -1,0 +1,52 @@
+{
+  "as_of_date": "2026-12-08",
+  "unmatched_ledger": [],
+  "unmatched_bank": [],
+  "duplicate_bank": [],
+  "stale_cheques": [],
+  "high_value_bank_charges": [],
+  "auto_posted_bank_charges": [],
+  "suspense_items": [],
+  "matching_differences": [],
+  "gl_postings": [],
+  "aging_summary": {
+    "0-7": {
+      "ledger_count": 0,
+      "ledger_total": "0.00",
+      "bank_count": 0,
+      "bank_total": "0.00",
+      "total_count": 0,
+      "total_amount": "0.00"
+    },
+    "8-30": {
+      "ledger_count": 0,
+      "ledger_total": "0.00",
+      "bank_count": 0,
+      "bank_total": "0.00",
+      "total_count": 0,
+      "total_amount": "0.00"
+    },
+    "31-90": {
+      "ledger_count": 0,
+      "ledger_total": "0.00",
+      "bank_count": 0,
+      "bank_total": "0.00",
+      "total_count": 0,
+      "total_amount": "0.00"
+    },
+    ">90": {
+      "ledger_count": 0,
+      "ledger_total": "0.00",
+      "bank_count": 0,
+      "bank_total": "0.00",
+      "total_count": 0,
+      "total_amount": "0.00"
+    }
+  },
+  "period_lock": {
+    "locked_through_date": null,
+    "locked_match_ids": [],
+    "locked_by": null,
+    "locked_at": null
+  }
+}
